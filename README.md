@@ -43,6 +43,7 @@ Independent skills maintained by teams building in the MegaETH ecosystem.
 
 ## Developer Tools
 
+- [Bitpont](https://www.bitpont.com/developers/api-reference/) - REST API for agents to request a token swap quote on MegaETH mainnet (chain ID 4326) without a wallet signature.
 - [mega-evm / mega-evme](https://github.com/megaeth-labs/mega-evm) - MegaETH's EVM implementation and CLI for transaction replay, gas profiling, and debugging.
 - [mega-tokenlist](https://github.com/megaeth-labs/mega-tokenlist) - Canonical machine-readable token metadata for MegaETH.
 - [MegaETH Wallet CLI (mega moss)](https://github.com/megaeth-labs/wallet-cli) - Install and run the wallet CLI for delegated keys, scoped permissions, and agent execution.
