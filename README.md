@@ -47,6 +47,7 @@ Independent skills maintained by teams building in the MegaETH ecosystem.
 - [mega-tokenlist](https://github.com/megaeth-labs/mega-tokenlist) - Canonical machine-readable token metadata for MegaETH.
 - [MegaETH Wallet CLI (mega moss)](https://github.com/megaeth-labs/wallet-cli) - Install and run the wallet CLI for delegated keys, scoped permissions, and agent execution.
 - [mtrkr-mcp-server](https://github.com/n1n4du/mtrkr-mcp-server) - Read-only MCP tools for MegaETH portfolios, positions, approvals, transactions, names, and pricing.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Learning Resources
 
